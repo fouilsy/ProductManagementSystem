@@ -1,6 +1,4 @@
-
 public class Product {
-
     private int id;
     private String name;
     private String category;
@@ -8,13 +6,11 @@ public class Product {
 
     private static int idGenerator = 1;
 
-    // No-argument constructor
     public Product() {
         id = idGenerator;
         idGenerator++;
     }
 
-    // Parameterized constructor
     public Product(String name, String category, double price) {
         id = idGenerator;
         idGenerator++;
@@ -24,7 +20,6 @@ public class Product {
         this.price = price;
     }
 
-    // Getters
     public int getId() {
         return id;
     }
@@ -41,7 +36,6 @@ public class Product {
         return price;
     }
 
-    // Setters
     public void setName(String name) {
         this.name = name;
     }
@@ -54,7 +48,6 @@ public class Product {
         this.price = price;
     }
 
-    // toString method
     @Override
     public String toString() {
         return "ID: " + id +
